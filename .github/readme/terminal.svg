@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" role="img" aria-label="Flag-capture terminal: Dr. Doome's Vault — RS256→HS256 confusion + PostgREST BAC">
+<title>Flag-capture terminal: Dr. Doome's Vault — RS256→HS256 confusion + PostgREST BAC</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#0a0e13"/><stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <linearGradient id="phosphor" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#00ff9c"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#00ff9c"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="tcs" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#7c5cff"/><stop offset="1" stop-color="#00a9e0"/>
+  </linearGradient>
+  <linearGradient id="tcspan" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#00a9e0"/><stop offset="1" stop-color="#ee3a82"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="hardglow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 1  0 0 0 0 0.6  0 0 0 0.05 0"/>
+  </filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" y="0" fill="#000" opacity="0.28"/>
+  </pattern>
+  <pattern id="mesh" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#16222e" stroke-width="1" opacity="0.5"/>
+  </pattern>
+
+  <clipPath id="tc"><rect width="1280" height="580" rx="10"/></clipPath>
+  <clipPath id="body"><rect x="0" y="48" width="1280" height="532"/></clipPath>
+</defs>
+<style>.led{animation:led 1.3s steps(1,end) infinite}@keyframes led{0%,55%{opacity:1}56%,100%{opacity:0.2}}</style>
+
+<clipPath id="card"><rect width="1280" height="580" rx="10"/></clipPath>
+<g clip-path="url(#card)">
+  <rect width="1280" height="580" fill="url(#bg)"/>
+  <rect width="1280" height="580" fill="url(#mesh)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#tcspan)"/>
+  <circle cx="26" cy="26" r="5" fill="#ff3b4e"/><circle cx="46" cy="26" r="5" fill="#ffb000"/><circle cx="66" cy="26" r="5" fill="#00ff9c"/>
+  <text x="640.0" y="31" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#5b7082">case 08 · dr_doomes_vault — exploit session</text>
+  <text x="1256" y="31" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#ff3b4e" class="led">● LIVE</text>
+  <line x1="0" y1="48" x2="1280" y2="48" stroke="#16222e"/>
+<g clip-path="url(#body)" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14.5">  <text x="26" y="84" opacity="0"><tspan fill="#00ff9c">$ </tspan><tspan fill="#e6f0f7">python3 doome_vault.py --target doome.tcshackquest.com</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.030;0.034;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="114" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#9fb4c7">[*] GET /api/public-token ........ guest JWT (RS256, kid=countdown-1)</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.095;0.099;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="144" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#00ff9c">[+] GET /.well-known/jwks.json ... RSA public key (n,e) recovered</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.160;0.164;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="174" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#9fb4c7">[*] rebuild pubkey -&gt; PEM (SubjectPublicKeyInfo)</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.225;0.229;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="204" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#ffb000">[*] alg-confusion: sign HS256 with the RSA PUBLIC key as the HMAC secret</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.290;0.294;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="234" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#9fb4c7">[*] forge  {"alg":"HS256"}  role=admin</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.355;0.359;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="264" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#00ff9c">[+] GET /rest/v1/releases  cookie=jwt .... 200 OK   « admin accepted »</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.420;0.424;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="294" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#9fb4c7">[*] enumerate PostgREST OpenAPI root -&gt; /scheduled_files (undocumented)</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.485;0.489;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="324" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#00ff9c">[+] GET /rest/v1/scheduled_files?select=*  -&gt; content column POPULATED</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.550;0.554;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="354" opacity="0"><tspan fill="#5b7082"></tspan><tspan fill="#ff3b4e">[!] time-lock enforced on /api/Vault.txt ONLY — data path ignores it</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.615;0.619;1" dur="15s" repeatCount="indefinite"/></text>  <text x="26" y="384" opacity="0"><tspan fill="#00ff9c">$ </tspan><tspan fill="#e6f0f7">echo "$FLAG"</tspan><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.680;0.684;1" dur="15s" repeatCount="indefinite"/></text>
+  <g opacity="0">
+    <rect x="22" y="398" width="600" height="40" rx="6" fill="#001a12" stroke="#00ff9c"/>
+    <text x="38" y="424" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="18" font-weight="700">
+      <tspan fill="#00ff9c">&gt;&gt;&gt; FLAG CAPTURED  </tspan><tspan fill="#ffb000">HQ11{████████████████}</tspan></text>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.745;0.755;1" dur="15s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="0;0;-4;3;0;0" keyTimes="0;0.745;0.755;0.765;0.775;1" dur="15s" repeatCount="indefinite"/>
+  </g>
+  <text x="640" y="424" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082" opacity="0">// dynamic per-solve · value redacted in this archive
+    <animate attributeName="opacity" values="0;0;0.9;0.9" keyTimes="0;0.765;0.795;1" dur="15s" repeatCount="indefinite"/>
+  </text>
+  <text x="26" y="462" fill="#00ff9c">$ </text><rect x="44" y="448" width="10" height="18" fill="#00ff9c"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.0s" calcMode="discrete" repeatCount="indefinite"/></rect></g>
+  <rect width="1280" height="580" fill="url(#scan)"/>
+  <rect width="1280" height="580" filter="url(#grain)"/>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="578.5" rx="10" fill="none" stroke="#16222e" stroke-width="1.5"/>
+</svg>

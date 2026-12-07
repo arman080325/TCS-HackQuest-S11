@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Points by discipline — 2600 total across 11 solves">
+<title>Points by discipline — 2600 total across 11 solves</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#0a0e13"/><stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <linearGradient id="phosphor" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#00ff9c"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#00ff9c"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="tcs" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#7c5cff"/><stop offset="1" stop-color="#00a9e0"/>
+  </linearGradient>
+  <linearGradient id="tcspan" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#00a9e0"/><stop offset="1" stop-color="#ee3a82"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="hardglow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 1  0 0 0 0 0.6  0 0 0 0.05 0"/>
+  </filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" y="0" fill="#000" opacity="0.28"/>
+  </pattern>
+  <pattern id="mesh" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#16222e" stroke-width="1" opacity="0.5"/>
+  </pattern>
+</defs>
+<clipPath id="card"><rect width="1280" height="440" rx="10"/></clipPath>
+<g clip-path="url(#card)">
+  <rect width="1280" height="440" fill="url(#bg)"/>
+  <rect width="1280" height="440" fill="url(#mesh)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#tcspan)"/>
+  <text x="40" y="54" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#5b7082" letter-spacing="4">// ./scoreboard --sum-points --group-by discipline</text>
+  <text x="40" y="86" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="28" font-weight="700" fill="#e6f0f7">POINTS BY DISCIPLINE</text>
+  <text x="1240" y="86" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#00ff9c">11 SOLVES · 2600 PTS</text>
+
+  <text x="360" y="145" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#9fb4c7">WEB · JWT · API</text>
+  <text x="40" y="145" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">4×</text>
+  <rect x="380" y="128" width="700" height="24" rx="5" fill="#000" fill-opacity="0.4" stroke="#16222e"/>
+  <rect x="380" y="128" width="0" height="24" rx="5" fill="#22d3ee" opacity="0.9" filter="url(#glow)">
+    <animate attributeName="width" values="0;0;700;700" keyTimes="0;0.050;0.250;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1094" y="146" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#22d3ee" opacity="0">800
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.250;0.270;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="360" y="185" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#9fb4c7">CRYPTO</text>
+  <text x="40" y="185" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">3×</text>
+  <rect x="380" y="168" width="700" height="24" rx="5" fill="#000" fill-opacity="0.4" stroke="#16222e"/>
+  <rect x="380" y="168" width="0" height="24" rx="5" fill="#00ff9c" opacity="0.9" filter="url(#glow)">
+    <animate attributeName="width" values="0;0;525;525" keyTimes="0;0.110;0.310;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="919" y="186" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#00ff9c" opacity="0">600
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.310;0.330;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="360" y="225" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#9fb4c7">DFIR · AI-SECURITY</text>
+  <text x="40" y="225" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">1×</text>
+  <rect x="380" y="208" width="700" height="24" rx="5" fill="#000" fill-opacity="0.4" stroke="#16222e"/>
+  <rect x="380" y="208" width="0" height="24" rx="5" fill="#a371f7" opacity="0.9" filter="url(#glow)">
+    <animate attributeName="width" values="0;0;438;438" keyTimes="0;0.170;0.370;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="832" y="226" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#a371f7" opacity="0">500
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.370;0.390;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="360" y="265" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#9fb4c7">REVERSING</text>
+  <text x="40" y="265" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">1×</text>
+  <rect x="380" y="248" width="700" height="24" rx="5" fill="#000" fill-opacity="0.4" stroke="#16222e"/>
+  <rect x="380" y="248" width="0" height="24" rx="5" fill="#ffb000" opacity="0.9" filter="url(#glow)">
+    <animate attributeName="width" values="0;0;262;262" keyTimes="0;0.230;0.430;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="656" y="266" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#ffb000" opacity="0">300
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.430;0.450;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="360" y="305" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#9fb4c7">NETWORK FORENSICS</text>
+  <text x="40" y="305" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">1×</text>
+  <rect x="380" y="288" width="700" height="24" rx="5" fill="#000" fill-opacity="0.4" stroke="#16222e"/>
+  <rect x="380" y="288" width="0" height="24" rx="5" fill="#22d3ee" opacity="0.9" filter="url(#glow)">
+    <animate attributeName="width" values="0;0;262;262" keyTimes="0;0.290;0.490;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="656" y="306" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#22d3ee" opacity="0">300
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.490;0.510;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="360" y="345" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#9fb4c7">MALWARE ANALYSIS</text>
+  <text x="40" y="345" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">1×</text>
+  <rect x="380" y="328" width="700" height="24" rx="5" fill="#000" fill-opacity="0.4" stroke="#16222e"/>
+  <rect x="380" y="328" width="0" height="24" rx="5" fill="#ff3b4e" opacity="0.9" filter="url(#glow)">
+    <animate attributeName="width" values="0;0;88;88" keyTimes="0;0.350;0.550;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="482" y="346" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#ff3b4e" opacity="0">100
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.550;0.570;1" dur="9s" repeatCount="indefinite"/>
+  </text>  <text x="40" y="412" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#5b7082">flagship ▸ <tspan fill="#a371f7">THE FORGOTTEN AGENT</tspan> — 500 pts · endpoint → network → AI-platform → vault kill-chain</text>
+  <rect width="1280" height="440" fill="url(#scan)"/>
+  <rect width="1280" height="440" filter="url(#grain)"/>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="438.5" rx="10" fill="none" stroke="#16222e" stroke-width="1.5"/>
+</svg>

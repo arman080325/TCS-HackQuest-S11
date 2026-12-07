@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Contest scorecard — TCS HackQuest Season 11">
+<title>Contest scorecard — TCS HackQuest Season 11</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#0a0e13"/><stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <linearGradient id="phosphor" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#00ff9c"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#00ff9c"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="tcs" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#7c5cff"/><stop offset="1" stop-color="#00a9e0"/>
+  </linearGradient>
+  <linearGradient id="tcspan" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#00a9e0"/><stop offset="1" stop-color="#ee3a82"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="hardglow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 1  0 0 0 0 0.6  0 0 0 0.05 0"/>
+  </filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" y="0" fill="#000" opacity="0.28"/>
+  </pattern>
+  <pattern id="mesh" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#16222e" stroke-width="1" opacity="0.5"/>
+  </pattern>
+</defs>
+<clipPath id="card"><rect width="1280" height="300" rx="10"/></clipPath>
+<g clip-path="url(#card)">
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#mesh)"/>
+  <rect x="0" y="0" width="6" height="300" fill="url(#tcs)"/>  <rect x="0" y="0" width="1280" height="3" fill="url(#tcspan)"/>
+  <text x="40" y="52" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="url(#tcspan)" letter-spacing="5">TCS HACKQUEST · SEASON 11 · ROUND 1</text>
+  <text x="40" y="86" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="28" font-weight="700" fill="#e6f0f7">CONTEST SCORECARD</text>
+  
+  <g filter="url(#glow)">
+    <path d="M 1184 60 C 1184 45.6, 1152.32 45.6, 1152.32 60 S 1184 74.4, 1184 60 S 1215.68 45.6, 1215.68 60 S 1184 74.4, 1184 60 Z" fill="none" stroke="url(#tcs)" stroke-width="2.7" stroke-linecap="round"/>
+    <circle r="2.7" fill="#e6f0f7">
+      <animateMotion dur="8s" repeatCount="indefinite" path="M 1184 60 C 1184 45.6, 1152.32 45.6, 1152.32 60 S 1184 74.4, 1184 60 S 1215.68 45.6, 1215.68 60 S 1184 74.4, 1184 60 Z"/>
+    </circle>
+  </g>
+  <text x="40" y="128" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082" letter-spacing="2">OPERATOR</text><text x="210" y="128" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#9fb4c7">Arman Ahemad Khan</text>  <text x="40" y="162" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082" letter-spacing="2">CT ID</text><text x="210" y="162" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#9fb4c7">DT20256978740</text>  <text x="40" y="196" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082" letter-spacing="2">COLLEGE</text><text x="210" y="196" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#9fb4c7">Silicon University, Bhubaneswar</text>  <text x="40" y="230" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082" letter-spacing="2">CONTEST DATE</text><text x="210" y="230" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#9fb4c7">05 December 2026</text>
+  <g opacity="0">
+    <rect x="810" y="118" width="210" height="110" rx="10" fill="#000" fill-opacity="0.45" stroke="#00ff9c"/>
+    <rect x="810" y="118" width="210" height="4" rx="2" fill="#00ff9c"/>
+    <text x="915" y="186" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="52" font-weight="700" fill="#00ff9c" filter="url(#glow)">11</text>
+    <text x="915" y="212" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#9fb4c7" letter-spacing="2">CHALLENGES SOLVED</text>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.25;0.35;1" dur="3s" fill="freeze"/>
+  </g>
+  <g opacity="0">
+    <rect x="1040" y="118" width="210" height="110" rx="10" fill="#000" fill-opacity="0.45" stroke="#22d3ee"/>
+    <rect x="1040" y="118" width="210" height="4" rx="2" fill="#22d3ee"/>
+    <text x="1145" y="186" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="52" font-weight="700" fill="#22d3ee" filter="url(#glow)">2600</text>
+    <text x="1145" y="212" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#9fb4c7" letter-spacing="2">TOTAL POINTS</text>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.45;0.55;1" dur="3s" fill="freeze"/>
+  </g>  <text x="40" y="274" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">method ▸ manual, targeted analysis · offline work on downloaded artifacts · <tspan fill="#9fb4c7">no automated scanners or brute-force tooling</tspan></text>
+  <rect width="1280" height="300" fill="url(#scan)"/>
+  <rect width="1280" height="300" filter="url(#grain)"/>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="298.5" rx="10" fill="none" stroke="#16222e" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96" role="img" aria-label="Case 01 — IDENTITY_LEAK (100 pts)">
+<title>Case 01 — IDENTITY_LEAK (100 pts)</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#0a0e13"/><stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <linearGradient id="phosphor" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#00ff9c"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#00ff9c"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="tcs" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#7c5cff"/><stop offset="1" stop-color="#00a9e0"/>
+  </linearGradient>
+  <linearGradient id="tcspan" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#00a9e0"/><stop offset="1" stop-color="#ee3a82"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="hardglow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 1  0 0 0 0 0.6  0 0 0 0.05 0"/>
+  </filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" y="0" fill="#000" opacity="0.28"/>
+  </pattern>
+  <pattern id="mesh" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#16222e" stroke-width="1" opacity="0.5"/>
+  </pattern>
+
+<clipPath id="hc"><rect width="1280" height="96" rx="10"/></clipPath>
+</defs>
+<style>.led{animation:led 1.6s steps(1,end) infinite}@keyframes led{0%,55%{opacity:1}56%,100%{opacity:0.2}}</style>
+<g clip-path="url(#hc)">
+  <rect width="1280" height="96" fill="url(#bg)"/>
+  <rect width="1280" height="96" fill="url(#mesh)"/>
+  <rect x="0" y="0" width="6" height="96" fill="#00ff9c"/>
+  <rect x="22" y="20" width="56" height="52" rx="6" fill="#000" fill-opacity="0.5" stroke="#00ff9c"/>
+  <text x="50" y="52" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="26" font-weight="700" fill="#00ff9c" filter="url(#glow)">01</text>
+  <text x="50" y="68" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10" fill="#00ff9c">100pts</text>
+  <text x="98" y="38" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082" letter-spacing="3">CASE FILE // HQ11</text>
+
+  <g filter="url(#glow)">
+    <text x="98" y="70" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="#ff3b4e" opacity="0.8">IDENTITY_LEAK
+      <animate attributeName="dx" values="0;-3;2;0;3;-2;0" keyTimes="0;0.02;0.04;0.5;0.52;0.54;1" dur="5.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.8;0.2;0.8;0.8" keyTimes="0;0.49;0.51;0.53;1" dur="5.3s" repeatCount="indefinite"/>
+    </text>
+    <text x="98" y="70" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="#22d3ee" opacity="0.8">IDENTITY_LEAK
+      <animate attributeName="dx" values="0;3;-2;0;-3;2;0" keyTimes="0;0.02;0.04;0.5;0.52;0.54;1" dur="5.3s" repeatCount="indefinite"/>
+    </text>
+    <text x="98" y="70" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="#e6f0f7">IDENTITY_LEAK</text>
+  </g><rect x="1189" y="26" width="43" height="22" rx="11" fill="#000" fill-opacity="0.4" stroke="#00ff9c" stroke-opacity="0.6"/><text x="1210.5" y="41" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#00ff9c">PKI</text><rect x="1111" y="26" width="70" height="22" rx="11" fill="#000" fill-opacity="0.4" stroke="#00ff9c" stroke-opacity="0.6"/><text x="1146.0" y="41" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#00ff9c">CRYPTO</text><text x="1240" y="68" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#00ff9c" class="led">● SOLVED · ARCHIVED</text>
+  <g transform="translate(770 46) rotate(-7)" opacity="0.85">
+    <rect x="-66" y="-19" width="132" height="38" rx="5" fill="none" stroke="#00ff9c" stroke-width="2.5"/>
+    <text x="0" y="7" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="19" font-weight="700" fill="#00ff9c" letter-spacing="3">CAPTURED</text>
+  </g>
+  <rect width="1280" height="96" fill="url(#scan)"/>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="94.5" rx="10" fill="none" stroke="#16222e"/>
+</svg>

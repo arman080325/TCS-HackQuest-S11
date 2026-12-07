@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="40" viewBox="0 0 1280 40" role="img" aria-label="data stream">
+<title>data stream</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#0a0e13"/><stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <linearGradient id="phosphor" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#00ff9c"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#00ff9c"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="tcs" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#7c5cff"/><stop offset="1" stop-color="#00a9e0"/>
+  </linearGradient>
+  <linearGradient id="tcspan" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#00a9e0"/><stop offset="1" stop-color="#ee3a82"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="hardglow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 1  0 0 0 0 0.6  0 0 0 0.05 0"/>
+  </filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" y="0" fill="#000" opacity="0.28"/>
+  </pattern>
+  <pattern id="mesh" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#16222e" stroke-width="1" opacity="0.5"/>
+  </pattern>
+<clipPath id="dc"><rect width="1280" height="40" rx="8"/></clipPath></defs><g clip-path="url(#dc)"><rect width="1280" height="40" fill="#0a0e13"/><text y="16" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#00ff9c" opacity="0.5" xml:space="preserve"><tspan x="0">78 62 19 36 9c a0 8c d7 45 ab e3 d4 28 56 72 9d 3d 64 89 5c 78 97 8b be 3b 75 9a 5c 73 8d 43 2e ec 27 e1 25 17 03 91 80 d8 2c 54 91 61 7d 5b 8e 0e 5f 4d 11 ec c4 01 ff 1e 5c 20 b8 a4 f7 10 95 59 54 39 df 78 e1 83 78 84 fa 71 ff 85 12 67 1a e5 5c a6 4d 09 fe de e2 86 0f 25 3a 5b 79 4a 1b 9f d9 15 a0 87 ff 2d 57 c1 82 7f 51 fe e8 1f a1 d2 ef ba 6e 15 41 fa 44  78 62 19 36 9c a0 8c d7 45 ab e3 d4 28 56 72 9d 3d 64 89 5c 78 97 8b be 3b 75 9a 5c 73 8d 43 2e ec 27 e1 25 17 03 91 80 d8 2c 54 91 61 7d 5b 8e 0e 5f 4d 11 ec c4 01 ff 1e 5c 20 b8 a4 f7 10 95 59 54 39 df 78 e1 83 78 84 fa 71 ff 85 12 67 1a e5 5c a6 4d 09 fe de e2 86 0f 25 3a 5b 79 4a 1b 9f d9 15 a0 87 ff 2d 57 c1 82 7f 51 fe e8 1f a1 d2 ef ba 6e 15 41 fa 44</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="-1280 0" dur="26s" repeatCount="indefinite"/></text><text y="31" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#22d3ee" opacity="0.3" xml:space="preserve"><tspan x="0">78 62 19 36 9c a0 8c d7 45 ab e3 d4 28 56 72 9d 3d 64 89 5c 78 97 8b be 3b 75 9a 5c 73 8d 43 2e ec 27 e1 25 17 03 91 80 d8 2c 54 91 61 7d 5b 8e 0e 5f 4d 11 ec c4 01 ff 1e 5c 20 b8 a4 f7 10 95 59 54 39 df 78 e1 83 78 84 fa 71 ff 85 12 67 1a e5 5c a6 4d 09 fe de e2 86 0f 25 3a 5b 79 4a 1b 9f d9 15 a0 87 ff 2d 57 c1 82 7f 51 fe e8 1f a1 d2 ef ba 6e 15 41 fa 44  78 62 19 36 9c a0 8c d7 45 ab e3 d4 28 56 72 9d 3d 64 89 5c 78 97 8b be 3b 75 9a 5c 73 8d 43 2e ec 27 e1 25 17 03 91 80 d8 2c 54 91 61 7d 5b 8e 0e 5f 4d 11 ec c4 01 ff 1e 5c 20 b8 a4 f7 10 95 59 54 39 df 78 e1 83 78 84 fa 71 ff 85 12 67 1a e5 5c a6 4d 09 fe de e2 86 0f 25 3a 5b 79 4a 1b 9f d9 15 a0 87 ff 2d 57 c1 82 7f 51 fe e8 1f a1 d2 ef ba 6e 15 41 fa 44</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="-1280 0" dur="34s" repeatCount="indefinite"/></text><rect width="1280" height="40" fill="url(#scan)"/></g><rect x="0.5" y="0.5" width="1279" height="39" rx="8" fill="none" stroke="#16222e"/></svg>
