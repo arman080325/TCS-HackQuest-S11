@@ -8,6 +8,13 @@
     <stop offset="0" stop-color="#00ff9c"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#00ff9c"/>
     <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="7s" repeatCount="indefinite"/>
   </linearGradient>
+  <linearGradient id="tcs" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#7c5cff"/><stop offset="1" stop-color="#00a9e0"/>
+  </linearGradient>
+  <linearGradient id="tcspan" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#ee3a82"/><stop offset="0.5" stop-color="#00a9e0"/><stop offset="1" stop-color="#ee3a82"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-1 0;0 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
   <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
     <feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
@@ -29,77 +36,77 @@
 <g clip-path="url(#card)">
   <rect width="1280" height="300" fill="url(#bg)"/>
   <rect width="1280" height="300" fill="url(#mesh)"/>
-  <text x="40" y="52" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#5b7082" letter-spacing="4">// loadout --list</text>  <text x="40" y="84" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="30" font-weight="700" fill="#e6f0f7">THE ARSENAL</text>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#tcspan)"/>  <text x="40" y="54" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#5b7082" letter-spacing="4">// loadout --list</text>  <text x="40" y="86" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="28" font-weight="700" fill="#e6f0f7">THE ARSENAL</text>
   <g opacity="0">
-    <rect x="40" y="110" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="40" y="110" width="4" height="76" rx="2" fill="#00ff9c"/>
-    <circle cx="66" cy="148.0" r="7" fill="none" stroke="#00ff9c" stroke-width="2"/>
-    <circle cx="66" cy="148.0" r="2.5" fill="#00ff9c"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.0s" repeatCount="indefinite"/></circle>
-    <text x="86" y="142" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">PowerShell</text>
-    <text x="86" y="164" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">recon · forging · bitwise</text>
+    <rect x="40" y="112" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="40" y="112" width="4" height="76" rx="2" fill="#00ff9c"/>
+    <circle cx="66" cy="150.0" r="7" fill="none" stroke="#00ff9c" stroke-width="2"/>
+    <circle cx="66" cy="150.0" r="2.5" fill="#00ff9c"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.0s" repeatCount="indefinite"/></circle>
+    <text x="86" y="144" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">OpenSSL · certutil</text>
+    <text x="86" y="166" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">x509 · EC keys · PKI</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.100;0.180;1" dur="3s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <rect x="340" y="110" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="340" y="110" width="4" height="76" rx="2" fill="#22d3ee"/>
-    <circle cx="366" cy="148.0" r="7" fill="none" stroke="#22d3ee" stroke-width="2"/>
-    <circle cx="366" cy="148.0" r="2.5" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.3s" repeatCount="indefinite"/></circle>
-    <text x="386" y="142" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">Python 3</text>
-    <text x="386" y="164" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">hmac · struct · urllib</text>
+    <rect x="340" y="112" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="340" y="112" width="4" height="76" rx="2" fill="#ffb000"/>
+    <circle cx="366" cy="150.0" r="7" fill="none" stroke="#ffb000" stroke-width="2"/>
+    <circle cx="366" cy="150.0" r="2.5" fill="#ffb000"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.3s" repeatCount="indefinite"/></circle>
+    <text x="386" y="144" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">objdump · Ghidra</text>
+    <text x="386" y="166" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">ELF static reversing</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.180;0.260;1" dur="3s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <rect x="640" y="110" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="640" y="110" width="4" height="76" rx="2" fill="#ffb000"/>
-    <circle cx="666" cy="148.0" r="7" fill="none" stroke="#ffb000" stroke-width="2"/>
-    <circle cx="666" cy="148.0" r="2.5" fill="#ffb000"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.6s" repeatCount="indefinite"/></circle>
-    <text x="686" y="142" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">tshark</text>
-    <text x="686" y="164" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">pcap · ip-frag dissect</text>
+    <rect x="640" y="112" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="640" y="112" width="4" height="76" rx="2" fill="#22d3ee"/>
+    <circle cx="666" cy="150.0" r="7" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="666" cy="150.0" r="2.5" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <text x="686" y="144" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">Wireshark · tshark</text>
+    <text x="686" y="166" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">pcap · IP-frag covert ch.</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.260;0.340;1" dur="3s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <rect x="940" y="110" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="940" y="110" width="4" height="76" rx="2" fill="#00ff9c"/>
-    <circle cx="966" cy="148.0" r="7" fill="none" stroke="#00ff9c" stroke-width="2"/>
-    <circle cx="966" cy="148.0" r="2.5" fill="#00ff9c"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.8999999999999999s" repeatCount="indefinite"/></circle>
-    <text x="986" y="142" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">OpenSSL</text>
-    <text x="986" y="164" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">x509 · keys · PKI</text>
+    <rect x="940" y="112" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="940" y="112" width="4" height="76" rx="2" fill="#ff3b4e"/>
+    <circle cx="966" cy="150.0" r="7" fill="none" stroke="#ff3b4e" stroke-width="2"/>
+    <circle cx="966" cy="150.0" r="2.5" fill="#ff3b4e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-0.8999999999999999s" repeatCount="indefinite"/></circle>
+    <text x="986" y="144" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">JWT forging</text>
+    <text x="986" y="166" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">RS256→HS256 · alg=none</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.340;0.420;1" dur="3s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <rect x="40" y="204" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="40" y="204" width="4" height="76" rx="2" fill="#ff3b4e"/>
-    <circle cx="66" cy="242.0" r="7" fill="none" stroke="#ff3b4e" stroke-width="2"/>
-    <circle cx="66" cy="242.0" r="2.5" fill="#ff3b4e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-1.2s" repeatCount="indefinite"/></circle>
-    <text x="86" y="236" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">JWT forge</text>
-    <text x="86" y="258" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">RS256 → HS256</text>
+    <rect x="40" y="206" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="40" y="206" width="4" height="76" rx="2" fill="#a371f7"/>
+    <circle cx="66" cy="244.0" r="7" fill="none" stroke="#a371f7" stroke-width="2"/>
+    <circle cx="66" cy="244.0" r="2.5" fill="#a371f7"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-1.2s" repeatCount="indefinite"/></circle>
+    <text x="86" y="238" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">known-plaintext XOR</text>
+    <text x="86" y="260" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">recover repeating keys</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.420;0.500;1" dur="3s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <rect x="340" y="204" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="340" y="204" width="4" height="76" rx="2" fill="#a371f7"/>
-    <circle cx="366" cy="242.0" r="7" fill="none" stroke="#a371f7" stroke-width="2"/>
-    <circle cx="366" cy="242.0" r="2.5" fill="#a371f7"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-1.5s" repeatCount="indefinite"/></circle>
-    <text x="386" y="236" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">LSB / stego</text>
-    <text x="386" y="258" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">ICO · PNG · JPEG</text>
+    <rect x="340" y="206" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="340" y="206" width="4" height="76" rx="2" fill="#22d3ee"/>
+    <circle cx="366" cy="244.0" r="7" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="366" cy="244.0" r="2.5" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <text x="386" y="238" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">DevTools · console</text>
+    <text x="386" y="260" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">client-side &amp; API bypass</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.500;0.580;1" dur="3s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <rect x="640" y="204" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="640" y="204" width="4" height="76" rx="2" fill="#ffb000"/>
-    <circle cx="666" cy="242.0" r="7" fill="none" stroke="#ffb000" stroke-width="2"/>
-    <circle cx="666" cy="242.0" r="2.5" fill="#ffb000"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-1.7999999999999998s" repeatCount="indefinite"/></circle>
-    <text x="686" y="236" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">base64 · XOR</text>
-    <text x="686" y="258" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">key reconstruction</text>
+    <rect x="640" y="206" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="640" y="206" width="4" height="76" rx="2" fill="#00ff9c"/>
+    <circle cx="666" cy="244.0" r="7" fill="none" stroke="#00ff9c" stroke-width="2"/>
+    <circle cx="666" cy="244.0" r="2.5" fill="#00ff9c"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-1.7999999999999998s" repeatCount="indefinite"/></circle>
+    <text x="686" y="238" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">base64 · HMAC-SHA256</text>
+    <text x="686" y="260" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">verify &amp; mint tokens</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.580;0.660;1" dur="3s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <rect x="940" y="204" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
-    <rect x="940" y="204" width="4" height="76" rx="2" fill="#22d3ee"/>
-    <circle cx="966" cy="242.0" r="7" fill="none" stroke="#22d3ee" stroke-width="2"/>
-    <circle cx="966" cy="242.0" r="2.5" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-2.1s" repeatCount="indefinite"/></circle>
-    <text x="986" y="236" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#e6f0f7">strings · hexdump</text>
-    <text x="986" y="258" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#5b7082">ELF · blob triage</text>
+    <rect x="940" y="206" width="280" height="76" rx="8" fill="#000" fill-opacity="0.45" stroke="#16222e"/>
+    <rect x="940" y="206" width="4" height="76" rx="2" fill="#ffb000"/>
+    <circle cx="966" cy="244.0" r="7" fill="none" stroke="#ffb000" stroke-width="2"/>
+    <circle cx="966" cy="244.0" r="2.5" fill="#ffb000"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="-2.1s" repeatCount="indefinite"/></circle>
+    <text x="986" y="238" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#e6f0f7">Python · PowerShell</text>
+    <text x="986" y="260" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#5b7082">sandboxed solve scripts</text>
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.660;0.740;1" dur="3s" fill="freeze"/>
   </g>
   <rect width="1280" height="300" fill="url(#scan)"/>
