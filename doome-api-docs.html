@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Doome's Vault API</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/api-docs.css">
+  <script src="/assets/api-docs.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <nav aria-label="API sections">
+        <p class="nav-title">Public API</p>
+        <a href="#token">1. Get the shared token</a>
+        <a href="#feed">2. Read the public countdown feed</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section id="token">
+        <h1>Public API</h1>
+        <p class="lead">Use the shared token to read the public countdown feed.</p>
+
+        <h2>1. Get the shared token</h2>
+        <div class="endpoint-head">
+          <span class="method">GET</span>
+          <code class="path">/api/public-token</code>
+        </div>
+
+        <div class="tryit">
+          <div class="btn-row">
+            <button id="get-token" type="button" class="btn btn-primary">Get public token</button>
+            <button id="copy-token" type="button" class="btn" disabled>Copy token</button>
+          </div>
+          <label for="token-output">Bearer token</label>
+          <textarea id="token-output" rows="5" readonly spellcheck="false"></textarea>
+          <p id="token-status" class="status" role="status" aria-live="polite">Get a token to call the public feed.</p>
+        </div>
+
+        <p>Verification key: <a href="/.well-known/jwks.json"><code>/.well-known/jwks.json</code></a></p>
+      </section>
+
+      <section id="feed">
+        <h2>2. Read the public countdown feed</h2>
+<pre><code>GET /rest/v1/releases?select=filename,release_at
+apikey: sb_publishable_countdown_lab
+Authorization: Bearer &lt;token&gt;</code></pre>
+
+        <div class="tryit">
+          <div class="btn-row">
+            <button id="try-feed" type="button" class="btn btn-primary" disabled>Try public request</button>
+          </div>
+          <pre id="feed-response" class="response" role="status" aria-live="polite"></pre>
+        </div>
+      </section>
+
+      <footer>
+        Plain-text reference: <a href="/public-api.txt">public-api.txt</a> · <a href="/">Back to countdown</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
+
